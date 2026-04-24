@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ImageSlider</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="icons/slider.png">
+    <script src="https://kit.fontawesome.com/4e693a4d1d.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <h1>ImageSlider</h1>
+    </nav>
+
+    <div class="container">
+        <div class="img-display-area">
+
+        </div>
+
+        <div class="btn-area">
+            <button type="button" id="backward-btn" onclick="backwardAction()"><i class="fa-solid fa-backward"></i></button>
+            <button type="button" id="reset-btn" onclick="resetAction()"><i class="fa-solid fa-arrow-rotate-left"></i></button>
+            <button type="button" id="forward-btn" onclick="forwardAction()"><i class="fa-solid fa-forward"></i></button>
+            
+            <form id="file-input-form" enctype="multipart/form-data">
+                <input type="file" id="file-input">
+            </form>
+            
+        </div>
+    </div>
+
+    
+    <div id="info-area"></div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
